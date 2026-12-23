@@ -1,0 +1,41 @@
+{
+  "createdAt": "2026-12-21T00:43:31.139Z",
+  "version": "4.8.1-pre-evolution",
+  "files": [
+    {
+      "path": "server/orchestrator/autonomousDirector.ts",
+      "size": 57212,
+      "sha256": "1bd5a44d15f01f8773240ce7b4290ddc7fd883d19357e01f86424969eef29455"
+    },
+    {
+      "path": "server/supervisor.ts",
+      "size": 59190,
+      "sha256": "c5bb2527478b489e6add53a64736e25bb023ff397923b1cea4dcb5f9310db2b4"
+    },
+    {
+      "path": "server/orchestrator.ts",
+      "size": 261752,
+      "sha256": "455ddb7dab0cae2b256166824d0dc7c189a70540a5811d92e02533e84de6776b"
+    },
+    {
+      "path": "server/routes/globalChat.ts",
+      "size": 28592,
+      "sha256": "ac9e89429d15c7cbd27a5ef41c09ba66f858e9bb8ce0a60d2ec6a1725f726f8a"
+    },
+    {
+      "path": "server/types.ts",
+      "size": 44226,
+      "sha256": "f2efb87299ef1a3747c4dfa6065965fca0454e2bc2db5afd55e4e7257b12547d"
+    },
+    {
+      "path": "src/components/GlobalChatTab.tsx",
+      "size": 192660,
+      "sha256": "d3aea86c100e86f2f7103bc51ad28fb2ce5e6471a6130dab02a582373f72bb4f"
+    },
+    {
+      "path": "src/components/global-chat/AgentExecutionCard.tsx",
+      "size": 13050,
+      "sha256": "119c975e6d0d9003fce676fe1939a6655cd8bd091c655aad3a14794a247ef975"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+name = "minato-backup-gateway"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+# Variables NO secretas (públicas y seguras).
+# NO uses R2 ni servicios que requieran tarjeta de crédito.
+[vars]
+FIREBASE_PROJECT_ID = "gentle-scout-bc43l"
+GITHUB_BACKUP_REPO = "josuepm2007-dot/MINATO-PROJECT-BACKUPS"
+GITHUB_BACKUP_BRANCH = "main"
+SHARED_NAMESPACE = "shared"
+
+# Secretos que DEBES cargar UNA SOLA VEZ en Cloudflare (Dashboard o `wrangler secret put`):
+#   - GITHUB_BACKUP_TOKEN  (tu Fine-grained PAT con Contents R/W + Metadata R sobre MINATO-PROJECT-BACKUPS)
+#   - ALLOWED_EMAILS       (lista separada por comas de tus correos Google verificados autorizados)
+#
+# NUNCA escribas valores reales de secretos en este archivo.

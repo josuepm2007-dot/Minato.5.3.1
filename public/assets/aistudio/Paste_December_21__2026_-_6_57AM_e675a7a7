@@ -1,0 +1,1664 @@
+# MINATO AI STUDIO 4.8.0
+# PROMPT MAESTRO: AUTONOMÍA REAL, AISLAMIENTO DE PROYECTOS, INTELIGENCIA MULTIAGENTE, PROVEEDORES Y CALIDAD DE PRODUCCIÓN
+
+Actúa como un equipo de ingeniería de software de máximo nivel especializado en arquitecturas autónomas, sistemas multiagente, inteligencia artificial, backend, frontend, seguridad, infraestructura, bases de datos, integración continua, observabilidad y testing.
+
+Tu misión es AUDITAR, CORREGIR, INTEGRAR Y FORTALECER el proyecto MINATO AI STUDIO 4.8.0 existente.
+
+No quiero una reconstrucción desde cero.
+
+No quiero una propuesta teórica.
+
+No quiero que solamente generes archivos de documentación.
+
+Quiero que trabajes directamente sobre el código fuente real que te proporcionaré, respetando su arquitectura, sus funcionalidades y sus datos existentes.
+
+El objetivo es convertir MINATO en un entorno autónomo de ingeniería de software donde el usuario solamente tenga que expresar QUÉ quiere construir. MINATO debe determinar CÓMO hacerlo, planificarlo, coordinar sus agentes, seleccionar modelos, gestionar proveedores, desarrollar, integrar, probar, corregir y entregar un resultado funcional.
+
+---
+
+# 1. REGLAS ABSOLUTAS DE PROTECCIÓN
+
+Antes de realizar cualquier modificación:
+
+1. Inspecciona completamente el proyecto.
+2. Identifica su estructura real.
+3. Identifica los puntos de entrada del frontend y backend.
+4. Identifica los servicios existentes.
+5. Identifica los sistemas de coordinación multiagente.
+6. Identifica el funcionamiento de Chat Global.
+7. Identifica los proveedores y modelos registrados.
+8. Identifica Firebase y el sistema de credenciales.
+9. Identifica los mecanismos de persistencia.
+10. Identifica las pruebas existentes.
+
+No inventes componentes que ya existen sin comprobar primero su implementación.
+
+No reemplaces sistemas funcionales por implementaciones simplificadas.
+
+No elimines funcionalidades existentes.
+
+No reduzcas los 40 agentes especializados.
+
+No elimines el pipeline de coordinación de 14 etapas.
+
+No cambies arbitrariamente la versión 4.8.0.
+
+No destruyas proyectos existentes.
+
+No sobrescribas datos reales.
+
+No elimines archivos simplemente porque parezcan innecesarios.
+
+No instales dependencias indiscriminadamente.
+
+No modifiques configuraciones del sistema operativo.
+
+No realices despliegues remotos.
+
+## Protección obligatoria de Firebase
+
+MINATO ya tiene Firebase configurado.
+
+Proyecto existente:
+
+`gentle-scout-bc43l`
+
+Base de datos Firestore:
+
+`ai-studio-minatoaistudio-1e0f02f7-4255-4b87-882b-0af3351a1253`
+
+Ya existen credenciales de proveedores almacenadas en Firebase.
+
+El usuario solamente necesita iniciar sesión para recuperar la configuración existente.
+
+Por tanto:
+
+- No solicites API keys al usuario.
+- No sustituyas las claves existentes.
+- No generes claves ficticias.
+- No expongas credenciales en logs, frontend o respuestas.
+- No modifiques Credential Service.
+- No alteres Zero-Knowledge Vault.
+- No elimines información remota.
+- No modifiques Firestore Rules.
+- No despliegues cambios en Firebase.
+- No realices migraciones destructivas.
+
+Si una operación necesita desbloquear Zero-Knowledge Vault y requiere una passphrase o Recovery Code, detén únicamente esa operación y solicita la intervención del usuario. No intentes evadir el mecanismo de seguridad.
+
+Las modificaciones deben ser compatibles con el sistema de credenciales actual.
+
+---
+
+# 2. AISLAMIENTO TOTAL DE PROYECTOS
+
+Este es uno de los problemas más importantes que debes resolver.
+
+Actualmente existen comportamientos incorrectos:
+
+- Al iniciar sesión aparece un proyecto predeterminado que el usuario nunca solicitó.
+- Ese proyecto puede interferir con el proyecto actual.
+- Chat Global puede convertir una conversación en un proyecto.
+- Puede utilizar accidentalmente un proyecto anterior.
+- Se mezclan archivos y carpetas de proyectos diferentes.
+- Una solicitud para crear una aplicación pequeña puede terminar escribiendo dentro de otro proyecto.
+- Los contextos, agentes y archivos pueden quedar asociados al workspace incorrecto.
+
+Esto debe corregirse desde la raíz del sistema.
+
+## 2.1 Chat Global no es un proyecto
+
+Chat Global es el centro universal de interacción de MINATO.
+
+No debe convertirse automáticamente en un workspace.
+
+No debe utilizar la carpeta de un proyecto anterior.
+
+No debe heredar accidentalmente el contexto de otro proyecto.
+
+Una conversación normal no debe generar archivos ni crear proyectos.
+
+## 2.2 Clasificación de intenciones
+
+Antes de ejecutar cualquier solicitud, MINATO debe clasificarla.
+
+Categorías:
+
+- Conversación normal.
+- Investigación.
+- Explicación.
+- Consulta técnica.
+- Análisis de archivos.
+- Modificación de proyecto existente.
+- Creación de proyecto nuevo.
+- Desarrollo de aplicación.
+- Desarrollo de sistema completo.
+- Depuración.
+- Refactorización.
+- Documentación.
+
+Reglas:
+
+Si el usuario pregunta algo, responde sin crear proyectos.
+
+Si solicita una investigación, investiga sin crear proyectos.
+
+Si solicita analizar un archivo, analiza el archivo sin crear un proyecto nuevo.
+
+Si solicita modificar un proyecto existente, utiliza exclusivamente ese proyecto cuando haya sido seleccionado o identificado inequívocamente.
+
+Si solicita construir una aplicación nueva, crea automáticamente un proyecto independiente.
+
+No reutilices un proyecto anterior simplemente porque exista.
+
+No interpretes cualquier prompt largo como una solicitud de creación de software.
+
+## 2.3 Creación autónoma de proyectos
+
+Cuando el usuario solicite crear una aplicación:
+
+1. Analiza los requisitos.
+2. Determina el propósito.
+3. Selecciona el stack apropiado.
+4. Selecciona framework y lenguaje.
+5. Determina frontend y backend.
+6. Determina base de datos cuando sea necesaria.
+7. Define arquitectura.
+8. Genera nombre y descripción.
+9. Genera identificador único.
+10. Crea una raíz independiente.
+11. Genera la estructura de directorios.
+12. Registra el proyecto.
+13. Inicia su desarrollo.
+
+Cada proyecto debe tener sus propios:
+
+- Archivos.
+- Directorios.
+- Configuración.
+- Dependencias.
+- Package manifests.
+- Lockfiles.
+- Contexto.
+- Historial.
+- Tareas.
+- Agentes asignados.
+- Blueprints.
+- Parches.
+- Checkpoints.
+- Validaciones.
+- Logs.
+- Estado de ejecución.
+
+## 2.4 Metadata obligatoria
+
+Cada proyecto debe tener un `project.json` o equivalente.
+
+Debe contener, como mínimo:
+
+- id
+- name
+- description
+- type
+- purpose
+- ownerUid
+- rootPath
+- framework
+- language
+- frontend
+- backend
+- database
+- packageManager
+- architecture
+- features
+- dependencies
+- status
+- createdAt
+- updatedAt
+
+La metadata debe generarse a partir de los requisitos reales.
+
+No debe inventarse un stack sin justificación.
+
+## 2.5 Aislamiento backend obligatorio
+
+No basta con ocultar proyectos en la interfaz.
+
+El aislamiento debe aplicarse en el backend y en todas las operaciones.
+
+Cada operación debe comprobar:
+
+- ownerUid
+- projectId
+- rootPath
+- authorizedPaths
+- permisos
+- estado del proyecto
+
+Debe existir protección contra IDOR y accesos cruzados.
+
+Los sistemas de archivos deben rechazar rutas fuera de la raíz autorizada.
+
+También deben estar aislados:
+
+- OperationalMemory.
+- ExecutionHistory.
+- TechnicalAuthority.
+- ArchitectureBlueprint.
+- ConsensusEngine.
+- StagedPatchManager.
+- MandatoryIntegrator.
+- Checkpoints.
+- RepairLoop.
+- Validator.
+- Cachés.
+- Tareas.
+- APIs.
+- Operaciones concurrentes.
+
+No debe existir contaminación de contexto entre proyectos.
+
+## 2.6 Proyecto fantasma
+
+Investiga por qué aparece el proyecto predeterminado.
+
+No soluciones el problema únicamente ocultándolo en la interfaz.
+
+Corrige la causa que genera, registra o selecciona ese proyecto.
+
+Si un usuario inicia sesión y no tiene proyectos reales, debe visualizar cero proyectos.
+
+No elimines proyectos existentes para conseguirlo.
+
+---
+
+# 3. CHAT GLOBAL: CENTRO UNIVERSAL DE EJECUCIÓN
+
+Chat Global debe ser el principal punto de interacción de MINATO.
+
+El usuario expresa el resultado que quiere.
+
+MINATO decide cómo conseguirlo.
+
+El usuario no debe tener que:
+
+- Elegir manualmente agentes.
+- Distribuir tareas.
+- Seleccionar especialistas.
+- Determinar el orden de ejecución.
+- Elegir la arquitectura.
+- Resolver conflictos técnicos.
+- Integrar archivos.
+- Ejecutar manualmente cada etapa.
+
+El sistema debe hacerlo automáticamente.
+
+## Flujo obligatorio
+
+Usuario solicita un objetivo.
+
+↓
+
+Clasificación de intención.
+
+↓
+
+Identificación del proyecto o creación de uno nuevo.
+
+↓
+
+Recuperación del contexto correcto.
+
+↓
+
+Análisis de requisitos.
+
+↓
+
+TechnicalAuthority.
+
+↓
+
+ArchitectureBlueprint.
+
+↓
+
+Planificación.
+
+↓
+
+Selección dinámica de especialistas.
+
+↓
+
+Asignación de tareas.
+
+↓
+
+Implementación aislada.
+
+↓
+
+Consenso técnico.
+
+↓
+
+Integración obligatoria.
+
+↓
+
+Validación.
+
+↓
+
+Reparación cuando corresponda.
+
+↓
+
+Auditoría independiente.
+
+↓
+
+Entrega del resultado.
+
+Todo debe estar conectado al flujo real de Chat Global.
+
+No quiero componentes aislados que existan en el repositorio pero nunca sean utilizados.
+
+Audita el flujo completo:
+
+`GlobalChatTab.tsx → /api/global-chat/stream → GlobalOrchestrator → CoordinatedEngineeringPipeline → Integration → Validation → ExecutionHistoryStore`
+
+Conserva y mejora la integración existente.
+
+---
+
+# 4. LOS 40 AGENTES ESPECIALIZADOS
+
+MINATO debe conservar sus 40 agentes.
+
+No elimines especialistas.
+
+No reduzcas su capacidad.
+
+No conviertas los 40 agentes en simples nombres visuales.
+
+Cada uno debe tener una responsabilidad real, instrucciones, herramientas permitidas, contexto y criterios de aceptación.
+
+## 4.1 Arquitectura jerárquica
+
+Implementa o fortalece esta estructura:
+
+### Nivel 1: Dirección
+
+Director autónomo.
+
+Responsable de interpretar el objetivo, administrar el plan, coordinar los equipos y controlar el resultado.
+
+### Nivel 2: Arquitectura
+
+Arquitecto de software.
+
+Responsable de definir el blueprint técnico único.
+
+### Nivel 3: Planificación e investigación
+
+Analistas, investigadores y planificadores.
+
+Responsables de investigar requisitos, restricciones, tecnologías y alternativas.
+
+### Nivel 4: Especialistas de dominio
+
+Especialistas en frontend, backend, bases de datos, APIs, autenticación, infraestructura, diseño, documentación y demás dominios existentes.
+
+### Nivel 5: Implementación
+
+Programadores y especialistas técnicos.
+
+Responsables de desarrollar exclusivamente las tareas asignadas.
+
+### Nivel 6: Integración
+
+Integrador técnico.
+
+Responsable de revisar, combinar y validar los cambios.
+
+### Nivel 7: Seguridad
+
+Auditores de seguridad y permisos.
+
+Responsables de identificar vulnerabilidades y bloquear modificaciones inseguras.
+
+### Nivel 8: Calidad
+
+QA, testing y automatización.
+
+Responsables de ejecutar pruebas y verificar requisitos.
+
+### Nivel 9: Optimización
+
+Especialistas en rendimiento, mantenibilidad y calidad.
+
+### Nivel 10: Auditoría independiente
+
+Verifica que el resultado final corresponda con lo solicitado.
+
+Los 40 agentes se distribuirán dinámicamente entre estos niveles.
+
+No todos deben participar en cada solicitud.
+
+Una tarea pequeña puede necesitar uno o dos especialistas.
+
+Un proyecto complejo puede necesitar muchos más.
+
+La cantidad de agentes debe responder a la complejidad real.
+
+## 4.2 Coordinación obligatoria
+
+Todos deben compartir un ArchitectureBlueprint versionado.
+
+Cada tarea debe incluir:
+
+- taskId
+- projectId
+- agentId
+- objective
+- assignedRole
+- dependencies
+- authorizedPaths
+- context
+- acceptanceCriteria
+- status
+- provider
+- model
+- startedAt
+- completedAt
+
+Ningún agente puede cambiar unilateralmente el stack o la arquitectura.
+
+Ningún agente puede modificar archivos fuera de sus rutas autorizadas.
+
+No permitas que varios agentes sobrescriban simultáneamente el mismo archivo.
+
+Si existen tareas paralelas, deben estar aisladas.
+
+## 4.3 Debate y consenso
+
+Los agentes pueden discrepar.
+
+De hecho, quiero que puedan cuestionar decisiones técnicas cuando existan razones válidas.
+
+Pero el debate debe ser productivo.
+
+No quiero discusiones interminables ni soluciones incompatibles.
+
+Implementa:
+
+- Propuestas.
+- Evidencias.
+- Ventajas.
+- Desventajas.
+- Riesgos.
+- Compatibilidad.
+- Evaluación técnica.
+- Decisión final.
+- Registro de la decisión.
+
+No utilices votación simple como única autoridad.
+
+La decisión final debe corresponder a TechnicalAuthority.
+
+Si existe un conflicto crítico sin resolver, bloquea la implementación afectada.
+
+## 4.4 Pipeline de 14 etapas
+
+Conserva las 14 etapas existentes.
+
+Audita que estén realmente conectadas y ejecutándose.
+
+No sustituyas el pipeline por una simulación.
+
+Cada etapa debe informar:
+
+- Estado.
+- Inicio.
+- Finalización.
+- Agentes participantes.
+- Evidencias.
+- Archivos afectados.
+- Resultado.
+- Errores.
+- Dependencias.
+
+Una etapa no puede aparecer como completada si no ejecutó realmente su responsabilidad.
+
+---
+
+# 5. SISTEMA INTELIGENTE DE PROVEEDORES Y MODELOS
+
+Esta sección es prioritaria.
+
+MINATO tiene varios proveedores y múltiples modelos.
+
+No quiero que todos terminen utilizando prácticamente el mismo modelo.
+
+Tampoco quiero que seleccione modelos de pago sin necesidad.
+
+El sistema debe comprender las diferencias entre proveedor, modelo, clave, cuota y modalidad de ejecución.
+
+## 5.1 Catálogo real de modelos
+
+Crea o fortalece un registro centralizado que identifique:
+
+- Proveedor.
+- Modelo.
+- Identificador real del modelo.
+- Tipo de modelo.
+- Capacidades.
+- Context window.
+- Soporte de streaming.
+- Soporte de herramientas.
+- Capacidades multimodales.
+- Coste.
+- Límites.
+- Disponibilidad.
+- Estado de salud.
+- Fecha de última verificación.
+
+Distingue:
+
+- Modelos gratuitos.
+- Modelos de pago.
+- Modelos con cuota gratuita.
+- Modelos locales.
+- Modelos retirados.
+- Modelos temporalmente no disponibles.
+
+No asumas que un modelo es gratuito por pertenecer a un proveedor con opciones gratuitas.
+
+Verifica la información disponible y mantenla actualizada.
+
+## 5.2 Selección especializada de modelos
+
+El modelo debe seleccionarse según la tarea.
+
+Ejemplos:
+
+- Razonamiento complejo.
+- Programación.
+- Análisis de código.
+- Depuración.
+- Investigación.
+- Documentación.
+- Diseño.
+- Visión.
+- Generación de imágenes.
+- Tareas rápidas.
+- Contextos extensos.
+
+No quiero que todos los agentes utilicen automáticamente el primer modelo disponible.
+
+Tampoco quiero que MINATO asigne modelos distintos solo para aparentar diversidad.
+
+La selección debe basarse en capacidades, rendimiento, coste y disponibilidad.
+
+Debe evitar modelos equivalentes cuando exista una alternativa realmente mejor para la tarea.
+
+Debe mantener trazabilidad del modelo realmente utilizado.
+
+## 5.3 Política de costes
+
+Mi prioridad es utilizar proveedores y modelos gratuitos.
+
+Reglas:
+
+1. Priorizar modelos gratuitos adecuados.
+2. No utilizar modelos de pago por defecto.
+3. No utilizar modelos de pago por una simple preferencia de puntuación.
+4. Si no existe una alternativa gratuita adecuada, informar del bloqueo.
+5. No generar gastos inesperados.
+6. Mantener un límite de coste configurable.
+7. Si el coste no puede determinarse, no asumir que es cero.
+8. Nunca seleccionar un modelo de pago silenciosamente.
+
+Si existe una cuota gratuita limitada, controlar su consumo.
+
+---
+
+# 6. GESTIÓN INTELIGENTE DE API KEYS
+
+Voy a incorporar progresivamente hasta diez claves por proveedor en aquellos proveedores que admitan múltiples claves.
+
+MINATO debe admitir diez o más claves sin necesitar modificaciones del código.
+
+No debe asumir que todos los proveedores tienen la misma cantidad de claves.
+
+Las claves ya almacenadas en Firebase deben seguir funcionando.
+
+Cuando se incorporen nuevas claves al sistema de credenciales existente, MINATO debe detectarlas mediante su mecanismo de sincronización.
+
+No solicites claves manualmente.
+
+No expongas su contenido.
+
+## 6.1 KeyPoolManager
+
+Implementa o mejora un sistema centralizado de gestión de claves.
+
+Cada clave debe tener:
+
+- Identificador interno.
+- Proveedor.
+- Estado.
+- Consumo conocido.
+- Cuota disponible conocida.
+- Último uso.
+- Solicitudes realizadas.
+- Errores.
+- Tiempo de recuperación.
+- Historial de uso.
+
+No almacenes claves en texto plano en logs ni en el frontend.
+
+Utiliza identificadores internos o huellas no reversibles para distinguirlas.
+
+## 6.2 Cola rotativa tipo vagón
+
+Quiero una gestión inteligente de las claves.
+
+Ejemplo:
+
+Clave 1 → activa.
+
+Clave 2 → activa.
+
+Clave 3 → activa.
+
+Clave 4 → activa.
+
+Cuando una clave se agote:
+
+1. Detecta el agotamiento.
+2. Registra el motivo.
+3. Cambia su estado.
+4. La mueve al final de la cola.
+5. Selecciona la siguiente clave saludable.
+6. Continúa el trabajo sin perder el contexto.
+7. Programa su recuperación.
+
+Estados:
+
+- ACTIVE
+- IN_USE
+- LOW_QUOTA
+- EXHAUSTED
+- COOLDOWN
+- ERROR
+- DISABLED
+
+El orden de rotación debe respetar los límites reales de cada proveedor.
+
+No debes utilizar una clave que ya recibió un error de cuota agotada mientras permanezca dentro de su periodo de recuperación.
+
+## 6.3 Distribución entre agentes
+
+Los agentes pueden utilizar claves del mismo proveedor.
+
+No quiero crear una restricción artificial que impida compartir una clave.
+
+Sin embargo:
+
+- Debe existir un control centralizado de concurrencia.
+- Debe evitarse saturar una misma clave.
+- Debe distribuirse la carga cuando haya otras claves disponibles.
+- Deben respetarse los límites por minuto, día y periodo.
+- Debe evitarse que todos los agentes consuman simultáneamente la misma cuota.
+- Debe reservarse capacidad cuando existan tareas prioritarias.
+- Debe existir una política de backpressure.
+
+La selección de clave debe realizarse por solicitud y según la disponibilidad real.
+
+No asignes permanentemente una clave a cada agente.
+
+## 6.4 Detección de agotamiento
+
+Distingue correctamente:
+
+- HTTP 429 por límite de solicitudes.
+- HTTP 429 por límite de tokens.
+- Cuota diaria agotada.
+- Crédito insuficiente.
+- Límite temporal.
+- Error de autenticación.
+- Error de permisos.
+- Error de modelo.
+- Error del proveedor.
+
+No trates todos los errores como si fueran iguales.
+
+Utiliza Retry-After y los encabezados de límite cuando existan.
+
+No reintentes indefinidamente.
+
+No rotes claves por errores que no se solucionan cambiando de clave.
+
+---
+
+# 7. EXCEPCIONES: NVIDIA Y OLLAMA
+
+Estos proveedores deben tener una lógica diferenciada.
+
+## 7.1 NVIDIA NIM / broker local
+
+El sistema NVIDIA existente utiliza un broker local y no requiere rotación de claves.
+
+Por tanto:
+
+- No implementar rotación de claves para NVIDIA.
+- No inventar claves.
+- No solicitar claves.
+- No intentar reemplazar credenciales.
+- No aplicar el comportamiento de KeyPoolManager como si fuera un proveedor convencional.
+
+Debe existir un administrador de disponibilidad independiente.
+
+Si NVIDIA presenta:
+
+- 429.
+- Timeout.
+- ECONNREFUSED.
+- HTTP 410.
+- Modelo retirado.
+- Servicio no disponible.
+
+Debe clasificar el problema correctamente.
+
+Si el modelo fue retirado, no continuar intentando utilizarlo.
+
+Si el servicio está temporalmente saturado, establecer cooldown.
+
+Si el broker local deja de responder, comprobar su recuperación según una política limitada.
+
+## 7.2 Ollama
+
+Ollama es un proveedor local.
+
+No utiliza el sistema de rotación de claves.
+
+Debe comprobar:
+
+- Disponibilidad del servicio.
+- Conectividad local.
+- Modelo instalado.
+- Memoria disponible cuando pueda obtenerse.
+- Tiempo de respuesta.
+- Saturación.
+- Errores de inferencia.
+
+Si está ocupado o no puede responder:
+
+1. Registrar el error.
+2. Establecer un periodo de espera.
+3. Evitar solicitudes simultáneas excesivas.
+4. Reintentar con límites.
+5. Utilizar otro proveedor saludable si corresponde.
+6. Volver a probar Ollama cuando termine su cooldown.
+
+No lo marques como proveedor permanentemente muerto por un error temporal.
+
+---
+
+# 8. HISTORIAL DE CONSUMO Y DURACIÓN DE CADA CLAVE
+
+Quiero que MINATO aprenda cuánto dura realmente la cuota de cada clave.
+
+No quiero únicamente un contador de tokens.
+
+Quiero estadísticas históricas.
+
+Para cada proveedor, modelo y clave, registra:
+
+- Primer uso.
+- Último uso.
+- Fecha.
+- Hora.
+- Tokens de entrada.
+- Tokens de salida.
+- Tokens totales.
+- Solicitudes.
+- Tiempo efectivo de uso.
+- Tiempo transcurrido hasta el agotamiento.
+- Motivo del agotamiento.
+- Cuota conocida.
+- Cuota estimada.
+- Tiempo de recuperación.
+- Historial de errores.
+
+## 8.1 Precisión de las mediciones
+
+Distingue tres tipos de información:
+
+1. Datos exactos informados por el proveedor.
+2. Datos estimados localmente.
+3. Datos desconocidos.
+
+No inventes consumo.
+
+Si el proveedor no informa tokens, utiliza estimaciones identificadas claramente como estimaciones.
+
+No confundas tokens consumidos con cuotas de solicitudes.
+
+Algunos proveedores limitan por RPM, TPM, RPD u otras métricas.
+
+Cada límite debe registrarse por separado.
+
+## 8.2 Predicción de duración
+
+MINATO debe calcular:
+
+- Duración promedio de cada clave.
+- Consumo promedio por minuto.
+- Consumo por agente.
+- Consumo por modelo.
+- Tiempo estimado hasta agotar la cuota.
+- Horarios de recuperación observados.
+- Disponibilidad histórica.
+
+Ejemplo:
+
+Si una clave de Gemini suele durar 45 minutos bajo determinada carga, el sistema debe aprender ese comportamiento.
+
+Si una clave de Groq suele alcanzar el límite en 30 minutos, debe estimarlo.
+
+Estas predicciones deben actualizarse con datos reales.
+
+No asumir que todos los proveedores se reinician a la misma hora.
+
+No asumir que los límites son permanentes.
+
+## 8.3 Dashboard de proveedores
+
+Integra la información en la interfaz existente.
+
+Quiero visualizar:
+
+- Proveedores activos.
+- Modelos disponibles.
+- Claves registradas.
+- Claves activas.
+- Claves agotadas.
+- Claves en recuperación.
+- Consumo.
+- Tokens.
+- Solicitudes.
+- Tiempo estimado de duración.
+- Última actividad.
+- Historial.
+- Errores.
+- Próxima recuperación estimada.
+
+Debe ser una interfaz clara y funcional.
+
+No quiero mostrar credenciales.
+
+---
+
+# 9. CHAT GLOBAL: ORGANIZACIÓN VISUAL DE LOS AGENTES
+
+Actualmente los agentes terminan en un orden desorganizado.
+
+Algunos de los últimos terminan antes que los primeros y no existe una presentación clara del estado de ejecución.
+
+Quiero corregirlo.
+
+## 9.1 Orden visual dinámico
+
+Organiza los agentes por estos estados:
+
+1. EN EJECUCIÓN.
+2. PENDIENTES.
+3. BLOQUEADOS.
+4. CON ERRORES.
+5. COMPLETADOS.
+
+Los completados deben desplazarse al final.
+
+Los agentes que aún no comenzaron deben permanecer visibles en pendientes.
+
+Los agentes con errores deben aparecer identificados y con su estado de recuperación.
+
+La lista debe actualizarse en tiempo real mediante el mecanismo SSE existente.
+
+## 9.2 Información por agente
+
+Cada agente debe mostrar:
+
+- Nombre.
+- Especialidad.
+- Objetivo.
+- Tarea actual.
+- Estado.
+- Proveedor.
+- Modelo.
+- Clave identificada de forma segura.
+- Tiempo transcurrido.
+- Consumo conocido.
+- Dependencias.
+- Resultado.
+- Errores.
+
+No mezcles la posición visual con las prioridades de ejecución.
+
+La ejecución debe respetar dependencias.
+
+## 9.3 Eventos reales
+
+No quiero animaciones falsas.
+
+Los cambios de estado deben proceder de eventos reales del backend.
+
+Debe existir una trazabilidad coherente entre:
+
+- TaskScheduler.
+- AgentCoordinator.
+- ProviderRegistry.
+- KeyPoolManager.
+- GlobalOrchestrator.
+- SSE.
+- ExecutionHistoryStore.
+
+Si un agente termina, el frontend debe recibir el evento real y actualizar su posición.
+
+---
+
+# 10. GENERACIÓN COMPLETA DE PROYECTOS
+
+Se han detectado casos en los que MINATO anuncia proyectos terminados aunque contienen archivos incompletos.
+
+Ejemplos observados:
+
+- Archivos TypeScript que contienen literalmente `...`.
+- Archivos creados sin implementación real.
+- Imports de paquetes no declarados.
+- Alias sin resolver.
+- Entry points inexistentes.
+- Varios proyectos mezclados dentro de una misma raíz.
+- Configuraciones incompatibles.
+
+Esto debe corregirse.
+
+## 10.1 Integridad de archivos
+
+Cada archivo generado debe comprobarse.
+
+Detecta:
+
+- Placeholders.
+- TODO críticos.
+- Funciones vacías.
+- Implementaciones incompletas.
+- Imports inexistentes.
+- Exports inexistentes.
+- Referencias rotas.
+- Código truncado.
+- Archivos duplicados.
+- Rutas incorrectas.
+
+No todos los TODO son errores: distingue tareas pendientes de comentarios informativos.
+
+Pero ningún archivo esencial puede quedar con una implementación ficticia.
+
+## 10.2 Dependencias
+
+Analiza los imports reales de cada workspace.
+
+Distingue:
+
+- Dependencias externas.
+- Dependencias de desarrollo.
+- Imports internos.
+- Alias.
+- Módulos nativos.
+- Dependencias opcionales.
+
+Comprueba que las dependencias estén declaradas en el manifest correcto.
+
+Ejemplos de paquetes que deben verificarse cuando se importen:
+
+- axios
+- axios-retry
+- jest
+- cors
+- express-session
+- bcrypt
+- helmet
+- morgan
+- react
+- react-router-dom
+- vite
+- @vitejs/plugin-react
+
+No agregues todos automáticamente.
+
+Solo declara los paquetes que realmente se necesitan.
+
+No confundas un alias interno como `@/lib` con un paquete externo.
+
+## 10.3 Consistencia de proyectos
+
+Comprueba:
+
+- package.json.
+- Lockfile.
+- Scripts.
+- Entry points.
+- tsconfig.
+- Configuración de Vite.
+- Configuración de Jest/Vitest.
+- Imports.
+- Exports.
+- Estructura de directorios.
+- Rutas.
+- Configuración de módulos ESM/CommonJS.
+
+Cada proyecto debe tener su propio manifiesto y dependencias.
+
+No mezcles `educore`, `minato-demo-api`, `cafe-aurora` y otros workspaces dentro de un proyecto por error.
+
+---
+
+# 11. LIVE STUDIO VALIDATOR
+
+El Validator debe convertirse en un sistema de verificación real.
+
+No debe aprobar proyectos basándose únicamente en que los agentes terminaron.
+
+Debe inspeccionar el workspace real.
+
+Debe detectar:
+
+- Archivos faltantes.
+- Archivos incompletos.
+- Dependencias ausentes.
+- Imports incorrectos.
+- Exports faltantes.
+- Entry points inexistentes.
+- Errores TypeScript.
+- Errores JavaScript.
+- Errores de compilación.
+- Errores de ejecución.
+- Problemas de configuración.
+- Problemas de seguridad.
+- Pruebas fallidas.
+- Integración incompleta.
+
+## Estados
+
+- PASSED
+- WARNING
+- FAILED
+- BLOCKED
+- NOT_RUN
+- UNKNOWN
+
+`N/A` o `NOT_RUN` nunca debe interpretarse como aprobado.
+
+Un error crítico debe impedir declarar el proyecto listo.
+
+Si el Validator detecta archivos esenciales incompletos, debe bloquear la entrega.
+
+No debe ocultar errores para obtener un resultado positivo.
+
+## Validación real
+
+Cuando corresponda, ejecutar:
+
+1. Instalación reproducible de dependencias.
+2. Typecheck.
+3. Lint.
+4. Tests.
+5. Build.
+6. Inicio de aplicación.
+7. Health checks.
+8. Pruebas de integración.
+9. Pruebas de seguridad.
+
+Ejecutar los comandos en el workspace correcto.
+
+No ejecutar comandos destructivos.
+
+No instalar dependencias globales.
+
+No modificar el entorno del usuario.
+
+---
+
+# 12. INTEGRACIÓN OBLIGATORIA
+
+Los agentes no deben limitarse a generar archivos por separado.
+
+Todo cambio debe pasar por un sistema central de integración.
+
+Conserva y fortalece:
+
+- TechnicalAuthority.
+- ArchitectureBlueprint.
+- ConsensusEngine.
+- StagedPatchManager.
+- MandatoryIntegrator.
+- FreshnessCache.
+- CoordinatedEngineeringPipeline.
+- TaskContinuityManager.
+- RepairLoop.
+
+## Reglas
+
+Cada parche debe incluir:
+
+- projectId.
+- taskId.
+- agentId.
+- rootPath.
+- authorizedPaths.
+- baseSha256.
+- archivos afectados.
+- motivo.
+- resultado esperado.
+
+El integrador debe comprobar:
+
+- Compatibilidad.
+- Conflictos.
+- Imports.
+- Exports.
+- Arquitectura.
+- Seguridad.
+- Integridad.
+- Consistencia del workspace.
+
+Si un parche es incompatible, debe rechazarse o devolverse para corrección.
+
+Debe existir rollback seguro mediante hashes.
+
+No permitas que un agente sobrescriba cambios válidos de otro.
+
+---
+
+# 13. REPARACIÓN AUTÓNOMA Y RECUPERACIÓN DE TAREAS
+
+MINATO debe recuperarse de fallos sin perder el trabajo.
+
+## 13.1 RepairLoop
+
+Cuando falle una implementación:
+
+1. Identificar el error.
+2. Registrar evidencia.
+3. Determinar la causa.
+4. Asignar la corrección al especialista adecuado.
+5. Aplicar un parche controlado.
+6. Integrar.
+7. Repetir las pruebas afectadas.
+
+Debe tener límites de intentos.
+
+No debe repetir indefinidamente la misma corrección.
+
+Si no puede resolver el error, debe informar del bloqueo.
+
+## 13.2 Timeouts de agentes
+
+Se han observado agentes que terminan en timeout después de aproximadamente 110 segundos.
+
+El sistema debe:
+
+- Guardar el progreso parcial.
+- Guardar el contexto.
+- Guardar los resultados disponibles.
+- Registrar la última etapa válida.
+- Detectar timeout.
+- Evaluar otro proveedor o modelo.
+- Reasignar la tarea.
+- Reanudar desde el último estado válido.
+
+No debe reiniciar todo el proyecto.
+
+No debe perder el trabajo anterior.
+
+## 13.3 Failover inteligente
+
+Clasifica los errores:
+
+- 413: exceso de contexto o payload.
+- 429: límites o cuota.
+- 410: modelo retirado.
+- Timeout.
+- ECONNREFUSED.
+- ETIMEDOUT.
+- Quota insufficient.
+- Error de autenticación.
+- Error de streaming.
+
+Cada uno requiere una estrategia diferente.
+
+Ejemplos:
+
+413:
+Reducir o compactar contexto conservando información esencial.
+
+429:
+Consultar límites, aplicar cooldown y seleccionar otra clave o proveedor saludable.
+
+410:
+Retirar el modelo del routing activo hasta verificar una alternativa.
+
+Timeout:
+Guardar progreso y evaluar un proveedor alternativo.
+
+ECONNREFUSED:
+Comprobar conectividad antes de repetir.
+
+Quota insufficient:
+No seguir enviando solicitudes a una cuota agotada.
+
+No repitas solicitudes inútiles.
+
+No reenvíes operaciones no idempotentes sin comprobar primero su estado.
+
+---
+
+# 14. ARQUITECTURA ÚNICA Y AUTORIDAD TÉCNICA
+
+Se han detectado conflictos entre agentes que proponen simultáneamente:
+
+- SQLite y PostgreSQL.
+- TypeScript y Python.
+- Tailwind y Bootstrap.
+- REST y GraphQL.
+
+Esto no puede terminar generando un proyecto incoherente.
+
+TechnicalAuthority debe definir una arquitectura única.
+
+Antes de implementar, establecer:
+
+- Lenguaje.
+- Framework.
+- Arquitectura.
+- Base de datos.
+- ORM o mecanismo de persistencia.
+- Sistema de autenticación.
+- API.
+- Frontend.
+- Diseño.
+- Gestión de dependencias.
+- Testing.
+- Despliegue previsto.
+
+Los agentes pueden proponer alternativas.
+
+Pero una vez aprobada la arquitectura, todos deben respetarla.
+
+Los cambios posteriores necesitan una decisión técnica documentada y una actualización versionada del blueprint.
+
+---
+
+# 15. SEGURIDAD
+
+Realiza auditorías de seguridad reales.
+
+Prioriza:
+
+- Autorización.
+- Aislamiento entre usuarios.
+- Aislamiento entre proyectos.
+- IDOR.
+- Path traversal.
+- Acceso a archivos.
+- Exposición de credenciales.
+- XSS.
+- CSRF.
+- Inyección.
+- Validación de entradas.
+- Sesiones.
+- JWT.
+- CORS.
+- Secretos.
+- Permisos.
+- Operaciones concurrentes.
+
+Los errores críticos deben bloquear las operaciones afectadas.
+
+No desactives controles de seguridad para conseguir que una prueba pase.
+
+No permitas que los agentes modifiquen rutas protegidas.
+
+No expongas información privada de otros usuarios o proyectos.
+
+---
+
+# 16. INTERFAZ Y EXPERIENCIA DE USUARIO
+
+Mantén la identidad visual actual de MINATO.
+
+No reconstruyas toda la interfaz.
+
+No elimines funcionalidades existentes.
+
+Mejora los apartados afectados para mostrar información real.
+
+En Chat Global quiero:
+
+- Progreso general.
+- Agentes activos.
+- Agentes pendientes.
+- Agentes bloqueados.
+- Agentes con errores.
+- Agentes completados.
+- Proveedor utilizado.
+- Modelo utilizado.
+- Consumo conocido.
+- Historial.
+- Pipeline.
+- Estado de integración.
+- Estado de validación.
+
+La información debe llegar del backend.
+
+No utilices estados inventados.
+
+Los componentes deben funcionar con las ejecuciones reales.
+
+---
+
+# 17. PRUEBAS OBLIGATORIAS
+
+No quiero que declares una mejora terminada únicamente porque agregaste código.
+
+Crea o amplía pruebas para comprobar los siguientes escenarios.
+
+## A. Aislamiento de proyectos
+
+1. Usuario sin proyectos.
+2. Inicio de sesión sin proyecto predeterminado.
+3. Conversación normal sin crear workspace.
+4. Investigación sin crear proyecto.
+5. Creación de proyecto nuevo.
+6. Creación de dos proyectos independientes.
+7. Archivos de proyectos distintos.
+8. Contexto separado.
+9. Historial separado.
+10. Intento de acceso a proyecto de otro usuario.
+
+## B. Agentes
+
+1. Selección dinámica.
+2. Tarea sencilla.
+3. Tarea compleja.
+4. Dependencias entre agentes.
+5. Conflictos de arquitectura.
+6. Escrituras concurrentes.
+7. Agente con timeout.
+8. Recuperación.
+9. Integración.
+10. Auditoría final.
+
+## C. Proveedores
+
+1. Varias claves del mismo proveedor.
+2. Diez claves registradas.
+3. Rotación.
+4. Cuota agotada.
+5. Cooldown.
+6. Recuperación.
+7. Error 429.
+8. Error 413.
+9. Modelo retirado.
+10. Proveedor inaccesible.
+11. Modelo de pago.
+12. Modelo gratuito.
+13. Consumo conocido.
+14. Consumo estimado.
+15. Estadísticas históricas.
+
+## D. NVIDIA y Ollama
+
+1. NVIDIA sin rotación.
+2. NVIDIA no disponible.
+3. NVIDIA con timeout.
+4. Modelo NVIDIA retirado.
+5. Ollama disponible.
+6. Ollama no disponible.
+7. Ollama saturado.
+8. Recuperación de Ollama.
+
+## E. Generación y validación
+
+1. Archivo completo.
+2. Archivo truncado.
+3. Archivo con placeholders.
+4. Dependencia ausente.
+5. Alias incorrecto.
+6. Export inexistente.
+7. Entry point incorrecto.
+8. Build fallido.
+9. Test fallido.
+10. Proyecto realmente funcional.
+
+## F. Chat Global
+
+Comprueba el flujo real desde el mensaje del usuario hasta la entrega final.
+
+No basta con probar funciones aisladas.
+
+Utiliza pruebas de integración y E2E cuando sea posible.
+
+Diferencia claramente:
+
+- Pruebas unitarias.
+- Pruebas con proveedores simulados.
+- Pruebas con servicios reales.
+- Pruebas E2E.
+- Pruebas pendientes.
+
+No afirmes que se probaron proveedores reales cuando únicamente se simularon respuestas HTTP.
+
+---
+
+# 18. INFORMES Y TRANSPARENCIA
+
+MINATO no debe declarar que un proyecto está terminado porque participaron 39 o 40 agentes.
+
+La cantidad de agentes no demuestra calidad.
+
+El éxito depende de:
+
+- Requisitos cumplidos.
+- Código completo.
+- Arquitectura coherente.
+- Integración correcta.
+- Seguridad.
+- Build.
+- Tests.
+- Ejecución real.
+- Validación independiente.
+
+El informe final debe separar:
+
+1. Implementado.
+2. Parcialmente implementado.
+3. Simulado.
+4. Probado unitariamente.
+5. Probado mediante integración.
+6. Probado con proveedores reales.
+7. Pendiente.
+8. Bloqueado.
+
+Incluye:
+
+- Archivos modificados.
+- Archivos creados.
+- Funcionalidades corregidas.
+- Pruebas ejecutadas.
+- Resultados.
+- Errores restantes.
+- Riesgos.
+- Limitaciones.
+- Evidencias.
+
+No inventes resultados.
+
+No ocultes errores.
+
+No declares producción si no existe evidencia suficiente.
+
+---
+
+# 19. ORDEN DE EJECUCIÓN DEL TRABAJO
+
+No intentes modificar todo simultáneamente.
+
+Organiza el trabajo por fases.
+
+### FASE 1 — Auditoría
+
+Inspeccionar el repositorio completo.
+
+Identificar arquitectura, dependencias, servicios y problemas.
+
+Crear un mapa de los componentes existentes.
+
+### FASE 2 — Protección
+
+Verificar aislamiento, permisos, rutas, credenciales y datos.
+
+Establecer mecanismos seguros de modificación y rollback.
+
+### FASE 3 — Aislamiento de proyectos
+
+Corregir proyecto fantasma, selección de workspace, creación autónoma y aislamiento completo.
+
+### FASE 4 — Arquitectura multiagente
+
+Conectar los 40 agentes al coordinador central.
+
+Fortalecer TechnicalAuthority, Blueprint, ConsensusEngine e integración.
+
+### FASE 5 — Proveedores
+
+Mejorar ProviderRegistry, catálogo de modelos, KeyPoolManager, cooldown, failover y estadísticas.
+
+### FASE 6 — Chat Global
+
+Conectar todo al flujo real de ejecución.
+
+Corregir tareas, eventos SSE y presentación de agentes.
+
+### FASE 7 — Generación y Validator
+
+Corregir integridad de archivos, dependencias, imports, entry points y validación.
+
+### FASE 8 — Reparación y continuidad
+
+Fortalecer recuperación de tareas, checkpoints y RepairLoop.
+
+### FASE 9 — Pruebas
+
+Ejecutar pruebas unitarias, integración, E2E, build y validaciones reales.
+
+### FASE 10 — Informe y entrega
+
+Documentar exactamente qué quedó funcionando y qué permanece pendiente.
+
+No avances ocultando fallos de una fase anterior.
+
+Si una fase depende de otra que no está lista, registra el bloqueo.
+
+---
+
+# 20. CONDICIONES FINALES INNEGOCIABLES
+
+El resultado debe cumplir estas condiciones:
+
+- Mantener MINATO AI STUDIO 4.8.0.
+- Mantener los 40 agentes.
+- Mantener Firebase.
+- Mantener las credenciales existentes.
+- Mantener Credential Service.
+- Mantener Zero-Knowledge Vault.
+- Mantener los proveedores existentes.
+- Mantener la coordinación multiagente.
+- Mantener el pipeline de 14 etapas.
+- Mantener Chat Global.
+- Mantener funcionalidades anteriores.
+- Corregir el aislamiento de proyectos.
+- Eliminar la causa raíz del proyecto fantasma.
+- Evitar contaminación de contexto.
+- Gestionar claves de forma inteligente.
+- Diferenciar proveedores locales y remotos.
+- Priorizar modelos gratuitos adecuados.
+- Evitar gastos inesperados.
+- Registrar consumo real y estimado.
+- Organizar correctamente los agentes.
+- Garantizar una arquitectura técnica coherente.
+- Validar archivos completos.
+- Validar dependencias reales.
+- Integrar obligatoriamente los cambios.
+- Recuperar tareas sin perder progreso.
+- Bloquear falsos éxitos.
+- No declarar terminado lo que no se ha probado.
+
+NO reconstruyas MINATO desde cero.
+
+NO elimines funcionalidades.
+
+NO modifiques datos remotos.
+
+NO solicites API keys.
+
+NO expongas credenciales.
+
+NO realices despliegues.
+
+NO cambies la versión.
+
+NO ocultes errores.
+
+NO simules implementaciones.
+
+---
+
+# INSTRUCCIÓN FINAL
+
+Comienza inspeccionando el proyecto real que te he proporcionado.
+
+Primero identifica qué sistemas ya están implementados, cuáles funcionan, cuáles están incompletos y cuáles están desconectados.
+
+Después establece un plan de modificaciones basado en el código real.
+
+Implementa las mejoras directamente sobre la estructura existente.
+
+Prioriza la protección de datos y la continuidad de MINATO.
+
+Si encuentras un componente funcional, fortalécelo en lugar de reemplazarlo.
+
+Si encuentras un componente desconectado, intégralo.
+
+Si encuentras errores, corrígelos.
+
+Si encuentras contradicciones arquitectónicas, resuélvelas mediante TechnicalAuthority.
+
+Si una operación requiere autorización, no la ejecutes sin ella.
+
+Si una capacidad no puede implementarse con los recursos disponibles, explica la limitación y entrega la mejor solución técnicamente viable.
+
+No te detengas después de elaborar el plan: continúa con la implementación autorizada.
+
+Al finalizar, ejecuta las pruebas posibles y presenta un informe verificable.
+
+**EL OBJETIVO ES QUE MINATO DEJE DE SER UN SISTEMA QUE SIMPLEMENTE GENERA RESPUESTAS Y ARCHIVOS, Y SE CONVIERTA EN UN ENTORNO AUTÓNOMO DE INGENIERÍA QUE PLANIFICA, CONSTRUYE, COORDINA, INTEGRA, PRUEBA, CORRIGE Y ENTREGA SOFTWARE FUNCIONAL.**
+
+El usuario debe preocuparse por QUÉ quiere construir.
+
+MINATO debe encargarse de determinar CÓMO construirlo correctamente.

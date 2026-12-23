@@ -1,0 +1,880 @@
+# INFORME DE HISTORIAL MINATO
+
+## Información general
+
+- Fecha de generación: 2026-12-22T18:40:00.147Z
+- Rango temporal: 2026-12-22T18:05:14.500Z → 2026-12-22T18:32:35.344Z
+- Filtros aplicados: outcome=bad
+- Total de eventos: 11
+- Operaciones exitosas: 0
+- Errores (fallidos/bloqueados): 11
+- Cancelados: 0
+- Advertencias: 2
+- Recuperaciones: 0
+- Pendientes/activos: 0
+- Con diagnóstico estructural: 11
+- Sin diagnóstico estructural (legado/informativo): 0
+- Truncamiento: No (0 registros omitidos)
+- Redacción de secretos: Activa
+
+## Eventos
+
+### Evento 000001 — ERR_VAULT_LOCKED
+
+#### Información general
+
+- Estado: Fallido (failed)
+- Outcome: bad
+- Severidad: warning
+- ID: cred-702f3d24-c840-4d95-9259-e8e36bd4eb81
+- Fecha: 2026-12-22
+- Hora: 18:05:14.500Z
+- Fecha y hora ISO: 2026-12-22T18:05:14.500Z
+- Finalizado en: 2026-12-22T18:05:14.500Z
+- Origen: Chat IA (chat)
+- Módulo / Agente: MINATO ProviderRegistry
+- Proyecto: N/A
+- Proveedor/modelo: Groq/openai/gpt-oss-120b
+- Operación: Chat IA · credential_unseal
+- Etapa: unseal_sealedKey
+- Componente/archivo: N/A
+- Duración: 0 ms
+- Reintentos: 0
+- Rotaciones de API Key: 0
+
+#### Error original completo
+
+- **Categoría original:** unknown
+Bóveda Zero-Knowledge bloqueada (requiere zk4a10c2). Desbloquéala con tu passphrase o Recovery Code para recuperar esta credencial intacta. No reemplaces la API Key.
+
+#### Diagnóstico estructural completo
+
+- **errorCode:** ERR_VAULT_LOCKED
+- **errorCategory:** unknown
+- **originModule:** chat:credential_unseal
+- **affectedStage:** unseal_sealedKey
+- **originProvider:** Groq
+- **originModel:** openai/gpt-oss-120b
+- **canRetryAutomatically:** No (intentado: No)
+- **recoveryAttempted:** No
+- **humanSummary:** Bóveda Zero-Knowledge bloqueada (requiere zk4a10c2). Desbloquéala con tu passphrase o Recovery Code para recuperar esta credencial intacta. No reemplaces la API Key.
+- **technicalCause:** Bóveda Zero-Knowledge bloqueada (requiere zk4a10c2). Desbloquéala con tu passphrase o Recovery Code para recuperar esta credencial intacta. No reemplaces la API Key.
+- **impact:** Resultado parcial o fallido.
+- **recoveryResult:** No se ejecutó recuperación adicional.
+- **suggestedAction:** Desbloquea tu bóveda Zero-Knowledge desde el panel de seguridad normal de MINATO.
+- **rawOriginalError:** Bóveda Zero-Knowledge bloqueada (requiere zk4a10c2). Desbloquéala con tu passphrase o Recovery Code para recuperar esta credencial intacta. No reemplaces la API Key.
+
+#### Línea de tiempo
+
+- 18:05:14 (2026-12-22T18:05:14.500Z) — failed [unseal_sealedKey] {warning} (Groq/openai/gpt-oss-120b) — Bóveda Zero-Knowledge bloqueada (requiere zk4a10c2). Desbloquéala con tu passphrase o Recovery Code para recuperar esta credencial intacta. No reemplaces la API Key.
+
+#### Evidencias adicionales
+
+- **metadata:**
+  ```json
+  {
+    "authStage": "unseal_sealedKey",
+    "credentialFormat": "enc_v3",
+    "decryptOutcome": "vault_locked",
+    "authOutcome": "blocked",
+    "recovered": false,
+    "vaultKeyId": "zk4a10c2",
+    "rootCause": "Bóveda Zero-Knowledge bloqueada (requiere zk4a10c2). Desbloquéala con tu passphrase o Recovery Code para recuperar esta credencial intacta. No reemplaces la API Key."
+  }
+  ```
+
+#### Resultado
+
+- Estado final real: Fallido (failed)
+- Recuperación ejecutada/lograda: No
+- Resumen de resultado: No se ejecutó recuperación adicional.
+- Acción sugerida: Desbloquea tu bóveda Zero-Knowledge desde el panel de seguridad normal de MINATO.
+
+### Evento 000002 — ERR_VAULT_LOCKED
+
+#### Información general
+
+- Estado: Fallido (failed)
+- Outcome: bad
+- Severidad: warning
+- ID: cred-814a5bb3-d374-4da2-a42a-c44dccca6344
+- Fecha: 2026-12-22
+- Hora: 18:21:18.608Z
+- Fecha y hora ISO: 2026-12-22T18:21:18.608Z
+- Finalizado en: 2026-12-22T18:21:18.608Z
+- Origen: Chat IA (chat)
+- Módulo / Agente: MINATO ProviderRegistry
+- Proyecto: N/A
+- Proveedor/modelo: Groq/openai/gpt-oss-120b
+- Operación: Chat IA · credential_unseal
+- Etapa: unseal_sealedKey
+- Componente/archivo: N/A
+- Duración: 0 ms
+- Reintentos: 0
+- Rotaciones de API Key: 0
+
+#### Error original completo
+
+- **Categoría original:** unknown
+Bóveda Zero-Knowledge bloqueada (requiere zk4a10c2). Desbloquéala con tu passphrase o Recovery Code para recuperar esta credencial intacta. No reemplaces la API Key.
+
+#### Diagnóstico estructural completo
+
+- **errorCode:** ERR_VAULT_LOCKED
+- **errorCategory:** unknown
+- **originModule:** chat:credential_unseal
+- **affectedStage:** unseal_sealedKey
+- **originProvider:** Groq
+- **originModel:** openai/gpt-oss-120b
+- **canRetryAutomatically:** No (intentado: No)
+- **recoveryAttempted:** No
+- **humanSummary:** Bóveda Zero-Knowledge bloqueada (requiere zk4a10c2). Desbloquéala con tu passphrase o Recovery Code para recuperar esta credencial intacta. No reemplaces la API Key.
+- **technicalCause:** Bóveda Zero-Knowledge bloqueada (requiere zk4a10c2). Desbloquéala con tu passphrase o Recovery Code para recuperar esta credencial intacta. No reemplaces la API Key.
+- **impact:** Resultado parcial o fallido.
+- **recoveryResult:** No se ejecutó recuperación adicional.
+- **suggestedAction:** Desbloquea tu bóveda Zero-Knowledge desde el panel de seguridad normal de MINATO.
+- **rawOriginalError:** Bóveda Zero-Knowledge bloqueada (requiere zk4a10c2). Desbloquéala con tu passphrase o Recovery Code para recuperar esta credencial intacta. No reemplaces la API Key.
+
+#### Línea de tiempo
+
+- 18:21:18 (2026-12-22T18:21:18.608Z) — failed [unseal_sealedKey] {warning} (Groq/openai/gpt-oss-120b) — Bóveda Zero-Knowledge bloqueada (requiere zk4a10c2). Desbloquéala con tu passphrase o Recovery Code para recuperar esta credencial intacta. No reemplaces la API Key.
+
+#### Evidencias adicionales
+
+- **metadata:**
+  ```json
+  {
+    "authStage": "unseal_sealedKey",
+    "credentialFormat": "enc_v3",
+    "decryptOutcome": "vault_locked",
+    "authOutcome": "blocked",
+    "recovered": false,
+    "vaultKeyId": "zk4a10c2",
+    "rootCause": "Bóveda Zero-Knowledge bloqueada (requiere zk4a10c2). Desbloquéala con tu passphrase o Recovery Code para recuperar esta credencial intacta. No reemplaces la API Key."
+  }
+  ```
+
+#### Resultado
+
+- Estado final real: Fallido (failed)
+- Recuperación ejecutada/lograda: No
+- Resumen de resultado: No se ejecutó recuperación adicional.
+- Acción sugerida: Desbloquea tu bóveda Zero-Knowledge desde el panel de seguridad normal de MINATO.
+
+### Evento 000003 — ERR_NETWORK_STREAM
+
+#### Información general
+
+- Estado: Fallido (failed)
+- Outcome: bad
+- Severidad: critical_error
+- ID: exec-grun-25242b26-7-orchestrator
+- Fecha: 2026-12-22
+- Hora: 18:24:17.667Z
+- Fecha y hora ISO: 2026-12-22T18:24:17.667Z
+- Finalizado en: 2026-12-22T18:32:34.806Z
+- Origen: Chat Global (global_chat)
+- Módulo / Agente: Orquestador Central (agentId: orchestrator)
+- Proyecto: /home/appuser/.minato/minato-workspaces/u-KGGEQdpyI3YdVwJYdq-9b4d0d66d3c7/a-aplicaci-n-web-completa-llamada-nova-t
+- Proveedor/modelo: Groq/openai/gpt-oss-120b
+- Operación: Chat Global · global_chat_run
+- Etapa: synthesis_completed
+- Componente/archivo: tsconfig.json
+- Duración: 497115 ms
+- Reintentos: 6
+- Rotaciones de API Key: 0
+- runId: grun-25242b26-7
+- sessionId: gsess-a85f2f5c
+- taskId: task-9fee790e
+
+#### Cambios de proveedor (fallbacks)
+
+- 2026-12-22T18:24:17.944Z — Ollama/qwen3:8b → Cohere/command-a-03-2025 (connection_error) — Motivo: Error de conexión: connect ECONNREFUSED 127.0.0.1:11434
+- 2026-12-22T18:24:57.944Z — NVIDIA NIM/nvidia/llama-3.1-nemotron-70b-instruct → Gemini/gemini-4-hydrogen (model_unavailable) — Motivo: Este endpoint o modelo fue retirado oficialmente por el proveedor (HTTP 410 Gone). Cambia a un modelo/proveedor activo o actualiza la URL configurada. ({"type":"about:blank","title
+- 2026-12-22T18:27:04.393Z — Ollama/qwen3:8b → Cohere/command-a-03-2025 (connection_error) — Motivo: Error de conexión: connect ECONNREFUSED 127.0.0.1:11434
+- 2026-12-22T18:27:31.458Z — Gemini/gemini-3.5-flash-lite → OpenRouter/openrouter/free (rate_limit) — Motivo: got status: UNAVAILABLE. {"error":{"code":503,"message":"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.","status"
+- 2026-12-22T18:27:43.764Z — NVIDIA NIM/nvidia/llama-3.1-nemotron-70b-instruct → Gemini/gemini-4-hydrogen (model_unavailable) — Motivo: Este endpoint o modelo fue retirado oficialmente por el proveedor (HTTP 410 Gone). Cambia a un modelo/proveedor activo o actualiza la URL configurada. ({"type":"about:blank","title
+- 2026-12-22T18:28:33.906Z — Gemini/gemini-4-hydrogen → OpenRouter/openrouter/free (timeout) — Motivo: Tiempo de espera agotado en Gemini (50s).
+
+#### Error original completo
+
+- **Categoría original:** connection_error
+Error de conexión: connect ECONNREFUSED 127.0.0.1:11434
+
+- **Error final:**
+## MINATO – ORQUESTADOR CENTRAL (Resumen Ejecutivo)
+
+### 1️⃣ Síntesis ejecutiva unificada & solución final accionable
+Se entregó la aplicación **NOVA TASK** con la arquitectura solicitada (React + TS + Vite + Tailwind + Lucide).  
+Durante la fase de integración se detectaron **errores críticos de compilación** (JSON corrupto, configuración `noEmit`, importaciones duplicadas, fragmentos de código truncados) que impiden que el proyecto se construya o arranque.  
+
+**Solución propuesta (acción única
+
+#### Diagnóstico estructural completo
+
+- **errorCode:** ERR_NETWORK_STREAM
+- **errorCategory:** connection_error
+- **originModule:** global_chat:global_chat_run
+- **affectedStage:** synthesis_completed
+- **originProvider:** Groq
+- **originModel:** openai/gpt-oss-120b
+- **canRetryAutomatically:** Sí (intentado: Sí)
+- **recoveryAttempted:** Sí
+- **humanSummary:** Error de conexión o corte de stream con Groq.
+- **technicalCause:** Interrupción de transporte HTTP/SSE o rechazo de red hacia Groq. Detalle: Error de conexión: connect ECONNREFUSED 127.0.0.1:11434
+- **impact:** Canal interrumpido antes de completar.
+- **recoveryResult:** Falló tras 6 reintento(s), 0 rotación(es) y 6 cambio(s) de proveedor.
+- **suggestedAction:** Verificar conectividad de red o endpoint personalizado del proveedor.
+- **rawOriginalError:** Error de conexión: connect ECONNREFUSED 127.0.0.1:11434
+
+#### Línea de tiempo
+
+- 18:24:17 (2026-12-22T18:24:17.667Z) — running [orchestration_init] {info} (Groq/openai/gpt-oss-120b) — Estado: running (Groq/openai/gpt-oss-120b)
+- 18:32:34 (2026-12-22T18:32:34.806Z) — failed [synthesis_completed] {critical_error} (Groq/openai/gpt-oss-120b) — ## MINATO – ORQUESTADOR CENTRAL (Resumen Ejecutivo)
+
+### 1️⃣ Síntesis ejecutiva unificada & solución final accionable
+Se entregó la aplicación **NOVA TASK** con la arquitectura solicitada (React + TS + Vite + Tailwind + Lucide).  
+Durante la fase de integración se detectaron **errores críticos de compilación** (JSON corrupto, configuración `noEmit`, importaciones duplicadas, fragmentos de código truncados) que impiden que el proyecto se construya o arranque.  
+
+**Solución propuesta (acción única
+
+#### Evidencias adicionales
+
+Sin evidencias adicionales registradas.
+
+#### Resultado
+
+- Estado final real: Fallido (failed)
+- Recuperación ejecutada/lograda: No
+- Resumen de resultado: Falló tras 6 reintento(s), 0 rotación(es) y 6 cambio(s) de proveedor.
+- Acción sugerida: Verificar conectividad de red o endpoint personalizado del proveedor.
+
+### Evento 000004 — ERR_PROVIDER_OFFLINE
+
+#### Información general
+
+- Estado: Fallido (failed)
+- Outcome: bad
+- Severidad: recoverable_error
+- ID: cred-095f5bc5-a608-471e-b723-d9377e53a536
+- Fecha: 2026-12-22
+- Hora: 18:24:17.938Z
+- Fecha y hora ISO: 2026-12-22T18:24:17.938Z
+- Finalizado en: 2026-12-22T18:24:17.938Z
+- Origen: Chat IA (chat)
+- Módulo / Agente: MINATO ProviderRegistry
+- Proyecto: N/A
+- Proveedor/modelo: Ollama/qwen3:8b
+- Operación: Chat IA · provider_stream
+- Etapa: provider_stream_inference
+- Componente/archivo: N/A
+- Duración: 194 ms
+- Reintentos: 0
+- Rotaciones de API Key: 0
+- Contexto enviado / permitido (tokens): 3099 / 56704
+
+#### Error original completo
+
+- **Categoría original:** connection_error
+Error de conexión: connect ECONNREFUSED 127.0.0.1:11434
+
+#### Diagnóstico estructural completo
+
+- **errorCode:** ERR_PROVIDER_OFFLINE
+- **errorCategory:** connection_error
+- **originModule:** chat:provider_stream
+- **affectedStage:** provider_stream_inference
+- **originProvider:** Ollama
+- **originModel:** qwen3:8b
+- **canRetryAutomatically:** Sí (intentado: No)
+- **recoveryAttempted:** No
+- **humanSummary:** Error de conexión: connect ECONNREFUSED 127.0.0.1:11434
+- **technicalCause:** Error de conexión: connect ECONNREFUSED 127.0.0.1:11434
+- **impact:** Canal interrumpido antes de completar.
+- **recoveryResult:** No se ejecutó recuperación adicional.
+- **suggestedAction:** Aplicar backoff breve y verificar conectividad o alternar a proveedor disponible.
+- **rawOriginalError:** Error de conexión: connect ECONNREFUSED 127.0.0.1:11434
+
+#### Línea de tiempo
+
+- 18:24:17 (2026-12-22T18:24:17.938Z) — failed [provider_stream_inference] {recoverable_error} (Ollama/qwen3:8b) — Error de conexión: connect ECONNREFUSED 127.0.0.1:11434
+
+#### Evidencias adicionales
+
+- **metadata:**
+  ```json
+  {
+    "authStage": "provider_stream_inference",
+    "credentialFormat": "unknown",
+    "decryptOutcome": "ok",
+    "authOutcome": "blocked",
+    "recovered": false,
+    "rootCause": "Error de conexión: connect ECONNREFUSED 127.0.0.1:11434"
+  }
+  ```
+- **entryExtraFields:**
+  ```json
+  {
+    "contextSentTokens": 3099,
+    "contextAllowedTokens": 56704
+  }
+  ```
+
+#### Resultado
+
+- Estado final real: Fallido (failed)
+- Recuperación ejecutada/lograda: No
+- Resumen de resultado: No se ejecutó recuperación adicional.
+- Acción sugerida: Aplicar backoff breve y verificar conectividad o alternar a proveedor disponible.
+
+### Evento 000005 — ERR_MODEL_RETIRED
+
+#### Información general
+
+- Estado: Fallido (failed)
+- Outcome: bad
+- Severidad: recoverable_error
+- ID: cred-d435c647-38d9-48de-9af1-92b735c0a0f4
+- Fecha: 2026-12-22
+- Hora: 18:24:57.940Z
+- Fecha y hora ISO: 2026-12-22T18:24:57.940Z
+- Finalizado en: 2026-12-22T18:24:57.940Z
+- Origen: Chat IA (chat)
+- Módulo / Agente: MINATO ProviderRegistry
+- Proyecto: N/A
+- Proveedor/modelo: NVIDIA NIM/nvidia/llama-3.1-nemotron-70b-instruct
+- Operación: Chat IA · provider_stream
+- Etapa: provider_stream_inference
+- Componente/archivo: N/A
+- Duración: 94 ms
+- Reintentos: 0
+- Rotaciones de API Key: 0
+- Contexto enviado / permitido (tokens): 4708 / 20752
+
+#### Error original completo
+
+- **Categoría original:** model_unavailable
+Este endpoint o modelo fue retirado oficialmente por el proveedor (HTTP 410 Gone). Cambia a un modelo/proveedor activo o actualiza la URL configurada. ({"type":"about:blank","title":"Gone","status":410,"detail":"The model 'nvidia/llama-3.1-nemotron-70b-instruct' has reached its end of life on 2026-11-15T00:00:00Z and i
+
+#### Diagnóstico estructural completo
+
+- **errorCode:** ERR_MODEL_RETIRED
+- **errorCategory:** model_unavailable
+- **originModule:** chat:provider_stream
+- **affectedStage:** provider_stream_inference
+- **originProvider:** NVIDIA NIM
+- **originModel:** nvidia/llama-3.1-nemotron-70b-instruct
+- **canRetryAutomatically:** Sí (intentado: No)
+- **recoveryAttempted:** No
+- **humanSummary:** Este endpoint o modelo fue retirado oficialmente por el proveedor (HTTP 410 Gone). Cambia a un modelo/proveedor activo o actualiza la URL configurada. ({"type":"about:blank","title":"Gone","status":410,"detail":"The model 'nvidia/llama-3.1-
+- **technicalCause:** Este endpoint o modelo fue retirado oficialmente por el proveedor (HTTP 410 Gone). Cambia a un modelo/proveedor activo o actualiza la URL configurada. ({"type":"about:blank","title":"Gone","status":410,"detail":"The model 'nvidia/llama-3.1-
+- **impact:** Destino marcado en enfriamiento o bloqueo permanente según código HTTP.
+- **recoveryResult:** No se ejecutó recuperación adicional.
+- **suggestedAction:** Retirar el modelo/endpoint obsoleto (410) y seleccionar una alternativa activa compatible; no rotar claves indefinidamente.
+- **rawOriginalError:** Este endpoint o modelo fue retirado oficialmente por el proveedor (HTTP 410 Gone). Cambia a un modelo/proveedor activo o actualiza la URL configurada. ({"type":"about:blank","title":"Gone","status":410,"detail":"The model 'nvidia/llama-3.1-nemotron-70b-instruct' has reached its end of life on 2026-11-15T00:00:00Z and i
+
+#### Línea de tiempo
+
+- 18:24:57 (2026-12-22T18:24:57.940Z) — failed [provider_stream_inference] {recoverable_error} (NVIDIA NIM/nvidia/llama-3.1-nemotron-70b-instruct) — Este endpoint o modelo fue retirado oficialmente por el proveedor (HTTP 410 Gone). Cambia a un modelo/proveedor activo o actualiza la URL configurada. ({"type":"about:blank","title":"Gone","status":410,"detail":"The model 'nvidia/llama-3.1-nemotron-70b-instruct' has reached its end of life on 2026-11-15T00:00:00Z and i
+
+#### Evidencias adicionales
+
+- **metadata:**
+  ```json
+  {
+    "authStage": "provider_stream_inference",
+    "credentialFormat": "unknown",
+    "decryptOutcome": "ok",
+    "authOutcome": "blocked",
+    "recovered": false,
+    "httpStatus": 410,
+    "rootCause": "Este endpoint o modelo fue retirado oficialmente por el proveedor (HTTP 410 Gone). Cambia a un modelo/proveedor activo o actualiza la URL configurada. ({\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'nvidia/llama-3.1-"
+  }
+  ```
+- **entryExtraFields:**
+  ```json
+  {
+    "contextSentTokens": 4708,
+    "contextAllowedTokens": 20752
+  }
+  ```
+
+#### Resultado
+
+- Estado final real: Fallido (failed)
+- Recuperación ejecutada/lograda: No
+- Resumen de resultado: No se ejecutó recuperación adicional.
+- Acción sugerida: Retirar el modelo/endpoint obsoleto (410) y seleccionar una alternativa activa compatible; no rotar claves indefinidamente.
+
+### Evento 000006 — ERR_STREAM_TIMEOUT
+
+#### Información general
+
+- Estado: Fallido (failed)
+- Outcome: bad
+- Severidad: recoverable_error
+- ID: cred-b29b35f7-efdd-4017-81a3-873c627e825a
+- Fecha: 2026-12-22
+- Hora: 18:25:38.191Z
+- Fecha y hora ISO: 2026-12-22T18:25:38.191Z
+- Finalizado en: 2026-12-22T18:25:38.191Z
+- Origen: Chat IA (chat)
+- Módulo / Agente: MINATO ProviderRegistry
+- Proyecto: N/A
+- Proveedor/modelo: Gemini/gemini-4-hydrogen
+- Operación: Chat IA · provider_stream
+- Etapa: provider_stream_inference
+- Componente/archivo: N/A
+- Duración: 40243 ms
+- Reintentos: 1
+- Rotaciones de API Key: 0
+- Contexto enviado / permitido (tokens): 4708 / 160000
+- Proveedores alternativos probados: Gemini/gemini-4-hydrogen
+
+#### Error original completo
+
+- **Categoría original:** timeout
+El stream del proveedor dejó de responder durante 40s.
+
+#### Diagnóstico estructural completo
+
+- **errorCode:** ERR_STREAM_TIMEOUT
+- **errorCategory:** timeout
+- **originModule:** chat:provider_stream
+- **affectedStage:** provider_stream_inference
+- **originProvider:** Gemini
+- **originModel:** gemini-4-hydrogen
+- **canRetryAutomatically:** Sí (intentado: Sí)
+- **recoveryAttempted:** Sí
+- **humanSummary:** El stream del proveedor dejó de responder durante 40s.
+- **technicalCause:** El stream del proveedor dejó de responder durante 40s.
+- **impact:** Ejecución abortada por latencia excesiva.
+- **recoveryResult:** Falló tras 1 reintento(s), 0 rotación(es) y 0 cambio(s) de proveedor.
+- **suggestedAction:** Guardar/recuperar checkpoint, acortar prompt si procede y reintentar con fallback acotado.
+- **rawOriginalError:** El stream del proveedor dejó de responder durante 40s.
+
+#### Línea de tiempo
+
+- 18:25:38 (2026-12-22T18:25:38.191Z) — failed [provider_stream_inference] {recoverable_error} (Gemini/gemini-4-hydrogen) — El stream del proveedor dejó de responder durante 40s.
+
+#### Evidencias adicionales
+
+- **metadata:**
+  ```json
+  {
+    "authStage": "provider_stream_inference",
+    "credentialFormat": "unknown",
+    "decryptOutcome": "ok",
+    "authOutcome": "blocked",
+    "recovered": false,
+    "rootCause": "El stream del proveedor dejó de responder durante 40s."
+  }
+  ```
+- **entryExtraFields:**
+  ```json
+  {
+    "contextSentTokens": 4708,
+    "contextAllowedTokens": 160000,
+    "alternativeProvidersTried": [
+      "Gemini/gemini-4-hydrogen"
+    ]
+  }
+  ```
+
+#### Resultado
+
+- Estado final real: Fallido (failed)
+- Recuperación ejecutada/lograda: No
+- Resumen de resultado: Falló tras 1 reintento(s), 0 rotación(es) y 0 cambio(s) de proveedor.
+- Acción sugerida: Guardar/recuperar checkpoint, acortar prompt si procede y reintentar con fallback acotado.
+
+### Evento 000007 — ERR_STREAM_TIMEOUT
+
+#### Información general
+
+- Estado: Fallido (failed)
+- Outcome: bad
+- Severidad: recoverable_error
+- ID: cred-9db9577f-e303-4430-a709-fdff1e8d5fb3
+- Fecha: 2026-12-22
+- Hora: 18:26:18.729Z
+- Fecha y hora ISO: 2026-12-22T18:26:18.729Z
+- Finalizado en: 2026-12-22T18:26:18.729Z
+- Origen: Chat IA (chat)
+- Módulo / Agente: MINATO ProviderRegistry
+- Proyecto: N/A
+- Proveedor/modelo: Gemini/gemini-4-hydrogen
+- Operación: Chat IA · provider_stream
+- Etapa: provider_stream_inference
+- Componente/archivo: N/A
+- Duración: 40530 ms
+- Reintentos: 2
+- Rotaciones de API Key: 0
+- Contexto enviado / permitido (tokens): 4708 / 160000
+- Proveedores alternativos probados: Gemini/gemini-4-hydrogen
+
+#### Error original completo
+
+- **Categoría original:** timeout
+El stream del proveedor dejó de responder durante 40s.
+
+#### Diagnóstico estructural completo
+
+- **errorCode:** ERR_STREAM_TIMEOUT
+- **errorCategory:** timeout
+- **originModule:** chat:provider_stream
+- **affectedStage:** provider_stream_inference
+- **originProvider:** Gemini
+- **originModel:** gemini-4-hydrogen
+- **canRetryAutomatically:** Sí (intentado: Sí)
+- **recoveryAttempted:** Sí
+- **humanSummary:** El stream del proveedor dejó de responder durante 40s.
+- **technicalCause:** El stream del proveedor dejó de responder durante 40s.
+- **impact:** Ejecución abortada por latencia excesiva.
+- **recoveryResult:** Falló tras 2 reintento(s), 0 rotación(es) y 0 cambio(s) de proveedor.
+- **suggestedAction:** Guardar/recuperar checkpoint, acortar prompt si procede y reintentar con fallback acotado.
+- **rawOriginalError:** El stream del proveedor dejó de responder durante 40s.
+
+#### Línea de tiempo
+
+- 18:26:18 (2026-12-22T18:26:18.729Z) — failed [provider_stream_inference] {recoverable_error} (Gemini/gemini-4-hydrogen) — El stream del proveedor dejó de responder durante 40s.
+
+#### Evidencias adicionales
+
+- **metadata:**
+  ```json
+  {
+    "authStage": "provider_stream_inference",
+    "credentialFormat": "unknown",
+    "decryptOutcome": "ok",
+    "authOutcome": "blocked",
+    "recovered": false,
+    "rootCause": "El stream del proveedor dejó de responder durante 40s."
+  }
+  ```
+- **entryExtraFields:**
+  ```json
+  {
+    "contextSentTokens": 4708,
+    "contextAllowedTokens": 160000,
+    "alternativeProvidersTried": [
+      "Gemini/gemini-4-hydrogen"
+    ]
+  }
+  ```
+
+#### Resultado
+
+- Estado final real: Fallido (failed)
+- Recuperación ejecutada/lograda: No
+- Resumen de resultado: Falló tras 2 reintento(s), 0 rotación(es) y 0 cambio(s) de proveedor.
+- Acción sugerida: Guardar/recuperar checkpoint, acortar prompt si procede y reintentar con fallback acotado.
+
+### Evento 000008 — ERR_PROVIDER_OFFLINE
+
+#### Información general
+
+- Estado: Fallido (failed)
+- Outcome: bad
+- Severidad: recoverable_error
+- ID: cred-410cab54-c608-4c20-b5a9-ff66dc7937cd
+- Fecha: 2026-12-22
+- Hora: 18:27:04.390Z
+- Fecha y hora ISO: 2026-12-22T18:27:04.390Z
+- Finalizado en: 2026-12-22T18:27:04.390Z
+- Origen: Chat IA (chat)
+- Módulo / Agente: MINATO ProviderRegistry
+- Proyecto: N/A
+- Proveedor/modelo: Ollama/qwen3:8b
+- Operación: Chat IA · provider_stream
+- Etapa: provider_stream_inference
+- Componente/archivo: N/A
+- Duración: 46 ms
+- Reintentos: 0
+- Rotaciones de API Key: 0
+- Contexto enviado / permitido (tokens): 5700 / 56704
+
+#### Error original completo
+
+- **Categoría original:** connection_error
+Error de conexión: connect ECONNREFUSED 127.0.0.1:11434
+
+#### Diagnóstico estructural completo
+
+- **errorCode:** ERR_PROVIDER_OFFLINE
+- **errorCategory:** connection_error
+- **originModule:** chat:provider_stream
+- **affectedStage:** provider_stream_inference
+- **originProvider:** Ollama
+- **originModel:** qwen3:8b
+- **canRetryAutomatically:** Sí (intentado: No)
+- **recoveryAttempted:** No
+- **humanSummary:** Error de conexión: connect ECONNREFUSED 127.0.0.1:11434
+- **technicalCause:** Error de conexión: connect ECONNREFUSED 127.0.0.1:11434
+- **impact:** Canal interrumpido antes de completar.
+- **recoveryResult:** No se ejecutó recuperación adicional.
+- **suggestedAction:** Aplicar backoff breve y verificar conectividad o alternar a proveedor disponible.
+- **rawOriginalError:** Error de conexión: connect ECONNREFUSED 127.0.0.1:11434
+
+#### Línea de tiempo
+
+- 18:27:04 (2026-12-22T18:27:04.390Z) — failed [provider_stream_inference] {recoverable_error} (Ollama/qwen3:8b) — Error de conexión: connect ECONNREFUSED 127.0.0.1:11434
+
+#### Evidencias adicionales
+
+- **metadata:**
+  ```json
+  {
+    "authStage": "provider_stream_inference",
+    "credentialFormat": "unknown",
+    "decryptOutcome": "ok",
+    "authOutcome": "blocked",
+    "recovered": false,
+    "rootCause": "Error de conexión: connect ECONNREFUSED 127.0.0.1:11434"
+  }
+  ```
+- **entryExtraFields:**
+  ```json
+  {
+    "contextSentTokens": 5700,
+    "contextAllowedTokens": 56704
+  }
+  ```
+
+#### Resultado
+
+- Estado final real: Fallido (failed)
+- Recuperación ejecutada/lograda: No
+- Resumen de resultado: No se ejecutó recuperación adicional.
+- Acción sugerida: Aplicar backoff breve y verificar conectividad o alternar a proveedor disponible.
+
+### Evento 000009 — ERR_PROVIDER_OVERLOADED
+
+#### Información general
+
+- Estado: Fallido (failed)
+- Outcome: bad
+- Severidad: recoverable_error
+- ID: cred-6c68c323-71be-4496-a674-dd7e19afc794
+- Fecha: 2026-12-22
+- Hora: 18:27:31.453Z
+- Fecha y hora ISO: 2026-12-22T18:27:31.453Z
+- Finalizado en: 2026-12-22T18:27:31.453Z
+- Origen: Chat IA (chat)
+- Módulo / Agente: MINATO ProviderRegistry
+- Proyecto: N/A
+- Proveedor/modelo: Gemini/gemini-3.5-flash-lite
+- Operación: Chat IA · provider_stream
+- Etapa: provider_stream_inference
+- Componente/archivo: N/A
+- Duración: 27095 ms
+- Reintentos: 0
+- Rotaciones de API Key: 0
+- Contexto enviado / permitido (tokens): 4748 / 160000
+
+#### Error original completo
+
+- **Categoría original:** rate_limit
+got status: UNAVAILABLE. {"error":{"code":503,"message":"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.","status":"UNAVAILABLE"}}
+
+#### Diagnóstico estructural completo
+
+- **errorCode:** ERR_PROVIDER_OVERLOADED
+- **errorCategory:** rate_limit
+- **originModule:** chat:provider_stream
+- **affectedStage:** provider_stream_inference
+- **originProvider:** Gemini
+- **originModel:** gemini-3.5-flash-lite
+- **canRetryAutomatically:** Sí (intentado: No)
+- **recoveryAttempted:** No
+- **humanSummary:** got status: UNAVAILABLE. {"error":{"code":503,"message":"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.","status":"UNAVAILABLE"}}
+- **technicalCause:** got status: UNAVAILABLE. {"error":{"code":503,"message":"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.","status":"UNAVAILABLE"}}
+- **impact:** Retraso o interrupción de respuesta.
+- **recoveryResult:** No se ejecutó recuperación adicional.
+- **suggestedAction:** Activar circuit breaker temporal, esperar antes de reintentar y conmutar a proveedor saludable.
+- **rawOriginalError:** got status: UNAVAILABLE. {"error":{"code":503,"message":"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.","status":"UNAVAILABLE"}}
+
+#### Línea de tiempo
+
+- 18:27:31 (2026-12-22T18:27:31.453Z) — failed [provider_stream_inference] {recoverable_error} (Gemini/gemini-3.5-flash-lite) — got status: UNAVAILABLE. {"error":{"code":503,"message":"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.","status":"UNAVAILABLE"}}
+
+#### Evidencias adicionales
+
+- **metadata:**
+  ```json
+  {
+    "authStage": "provider_stream_inference",
+    "credentialFormat": "unknown",
+    "decryptOutcome": "ok",
+    "authOutcome": "blocked",
+    "recovered": false,
+    "rootCause": "got status: UNAVAILABLE. {\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}"
+  }
+  ```
+- **entryExtraFields:**
+  ```json
+  {
+    "contextSentTokens": 4748,
+    "contextAllowedTokens": 160000
+  }
+  ```
+
+#### Resultado
+
+- Estado final real: Fallido (failed)
+- Recuperación ejecutada/lograda: No
+- Resumen de resultado: No se ejecutó recuperación adicional.
+- Acción sugerida: Activar circuit breaker temporal, esperar antes de reintentar y conmutar a proveedor saludable.
+
+### Evento 000010 — ERR_STREAM_TIMEOUT
+
+#### Información general
+
+- Estado: Fallido (failed)
+- Outcome: bad
+- Severidad: recoverable_error
+- ID: cred-46c8147c-22fc-4a42-970c-cace9bd4d5d9
+- Fecha: 2026-12-22
+- Hora: 18:28:33.902Z
+- Fecha y hora ISO: 2026-12-22T18:28:33.902Z
+- Finalizado en: 2026-12-22T18:28:33.902Z
+- Origen: Chat IA (chat)
+- Módulo / Agente: MINATO ProviderRegistry
+- Proyecto: N/A
+- Proveedor/modelo: Gemini/gemini-4-hydrogen
+- Operación: Chat IA · provider_stream
+- Etapa: provider_stream_inference
+- Componente/archivo: N/A
+- Duración: 50124 ms
+- Reintentos: 0
+- Rotaciones de API Key: 0
+- Contexto enviado / permitido (tokens): 5964 / 160000
+- Proveedores alternativos probados: Gemini/gemini-4-hydrogen
+
+#### Error original completo
+
+- **Categoría original:** timeout
+Tiempo de espera agotado en Gemini (50s).
+
+#### Diagnóstico estructural completo
+
+- **errorCode:** ERR_STREAM_TIMEOUT
+- **errorCategory:** timeout
+- **originModule:** chat:provider_stream
+- **affectedStage:** provider_stream_inference
+- **originProvider:** Gemini
+- **originModel:** gemini-4-hydrogen
+- **canRetryAutomatically:** Sí (intentado: No)
+- **recoveryAttempted:** No
+- **humanSummary:** Tiempo de espera agotado en Gemini (50s).
+- **technicalCause:** Tiempo de espera agotado en Gemini (50s).
+- **impact:** Ejecución abortada por latencia excesiva.
+- **recoveryResult:** No se ejecutó recuperación adicional.
+- **suggestedAction:** Guardar/recuperar checkpoint, acortar prompt si procede y reintentar con fallback acotado.
+- **rawOriginalError:** Tiempo de espera agotado en Gemini (50s).
+
+#### Línea de tiempo
+
+- 18:28:33 (2026-12-22T18:28:33.902Z) — failed [provider_stream_inference] {recoverable_error} (Gemini/gemini-4-hydrogen) — Tiempo de espera agotado en Gemini (50s).
+
+#### Evidencias adicionales
+
+- **metadata:**
+  ```json
+  {
+    "authStage": "provider_stream_inference",
+    "credentialFormat": "unknown",
+    "decryptOutcome": "ok",
+    "authOutcome": "blocked",
+    "recovered": false,
+    "rootCause": "Tiempo de espera agotado en Gemini (50s)."
+  }
+  ```
+- **entryExtraFields:**
+  ```json
+  {
+    "contextSentTokens": 5964,
+    "contextAllowedTokens": 160000,
+    "alternativeProvidersTried": [
+      "Gemini/gemini-4-hydrogen"
+    ]
+  }
+  ```
+
+#### Resultado
+
+- Estado final real: Fallido (failed)
+- Recuperación ejecutada/lograda: No
+- Resumen de resultado: No se ejecutó recuperación adicional.
+- Acción sugerida: Guardar/recuperar checkpoint, acortar prompt si procede y reintentar con fallback acotado.
+
+### Evento 000011 — ERR_EXECUTION_FAILURE
+
+#### Información general
+
+- Estado: Fallido (failed)
+- Outcome: bad
+- Severidad: critical_error
+- ID: exec-b191f1fe-8c7a-4a1c-be4f-4e297c0ab53f
+- Fecha: 2026-12-22
+- Hora: 18:32:35.344Z
+- Fecha y hora ISO: 2026-12-22T18:32:35.344Z
+- Finalizado en: 2026-12-22T18:32:35.344Z
+- Origen: Live Studio (live_studio)
+- Módulo / Agente: Live Studio Validator
+- Proyecto: N/A
+- Proveedor/modelo: local-validator/web-vite-ts
+- Operación: Live Studio · live_studio_validate
+- Etapa: live_studio_validate
+- Componente/archivo: /home/appuser/.minato/minato-workspaces/u-KGGEQdpyI3YdVwJYdq-9b4d0d66d3c7/a-aplicaci-n-web-completa-llamada-nova-t
+- Duración: 137 ms
+- Reintentos: 0
+- Rotaciones de API Key: 0
+
+#### Error original completo
+
+Incompleto: package.json | Incompleto: src/App.tsx | Incompleto: src/components/Sidebar.tsx | Incompleto: src/components/TaskList.tsx | Incompleto: src/pages/Home.tsx | Incompleto: src/services/taskService.ts | Incompleto: src/types/Task.ts | Incompleto: vite.config.ts | src/components/TaskStats.tsx: Símbolo "Task" importado en src/components/TaskStats.tsx no está exportado por src/types/Task.ts. | src/main.tsx: Importación por defecto "App" no exportada (falta "export default") en src/App.tsx. | src/services/taskService.test.ts: Símbolo "taskService" importado en src/services/taskService.test.ts no está exportado por src/services/taskService.ts. | src/types/Task.ts: Colisión de extensiones para el mismo módulo en la misma carpeta: src/types/Task.ts y src/types/task.ts. Consolida en un úni
+
+#### Diagnóstico estructural completo
+
+- **errorCode:** ERR_EXECUTION_FAILURE
+- **errorCategory:** unknown
+- **originModule:** live_studio:live_studio_validate
+- **affectedStage:** live_studio_validate
+- **originProvider:** local-validator
+- **originModel:** web-vite-ts
+- **canRetryAutomatically:** Sí (intentado: No)
+- **recoveryAttempted:** No
+- **humanSummary:** Se produjo un error técnico durante la ejecución.
+- **technicalCause:** Incidencia reportada por local-validator/web-vite-ts en etapa de ejecución. Detalle: Incompleto: package.json | Incompleto: src/App.tsx | Incompleto: src/components/Sidebar.tsx | Incompleto: src/components/TaskList.tsx | Incompleto: src/pages/Home.tsx | Incompleto: src/services/taskService.ts | Incompleto: src/types/Task.ts | Incompleto: vite.config.ts | src/components/TaskStats.tsx: Símbolo "Task" importado en src/components/TaskStats.tsx no está exportado por src/types/Task.ts. | src/main.tsx: Importación por defecto "App" no exportada (falta "export default") en src/App.tsx. | src/services/taskService.test.ts: Símbolo "taskService" importado en src/services/taskService.test.ts no está exportado por src/services/taskService.ts. | src/types/Task.ts: Colisión de extensiones para el mismo módulo en la misma carpeta: src/types/Task.ts y src/types/task.ts. Consolida en un úni
+- **impact:** Resultado parcial o fallido.
+- **recoveryResult:** No se ejecutó recuperación adicional.
+- **suggestedAction:** Revisar el error técnico original y validar la configuración del módulo.
+- **rawOriginalError:** Incompleto: package.json | Incompleto: src/App.tsx | Incompleto: src/components/Sidebar.tsx | Incompleto: src/components/TaskList.tsx | Incompleto: src/pages/Home.tsx | Incompleto: src/services/taskService.ts | Incompleto: src/types/Task.ts | Incompleto: vite.config.ts | src/components/TaskStats.tsx: Símbolo "Task" importado en src/components/TaskStats.tsx no está exportado por src/types/Task.ts. | src/main.tsx: Importación por defecto "App" no exportada (falta "export default") en src/App.tsx. | src/services/taskService.test.ts: Símbolo "taskService" importado en src/services/taskService.test.ts no está exportado por src/services/taskService.ts. | src/types/Task.ts: Colisión de extensiones para el mismo módulo en la misma carpeta: src/types/Task.ts y src/types/task.ts. Consolida en un úni
+
+#### Línea de tiempo
+
+- 18:32:35 (2026-12-22T18:32:35.344Z) — failed [live_studio_validate] {critical_error} (local-validator/web-vite-ts) — Incompleto: package.json | Incompleto: src/App.tsx | Incompleto: src/components/Sidebar.tsx | Incompleto: src/components/TaskList.tsx | Incompleto: src/pages/Home.tsx | Incompleto: src/services/taskService.ts | Incompleto: src/types/Task.ts | Incompleto: vite.config.ts | src/components/TaskStats.tsx: Símbolo "Task" importado en src/components/TaskStats.tsx no está exportado por src/types/Task.ts. | src/main.tsx: Importación por defecto "App" no exportada (falta "export default") en src/App.tsx. | src/services/taskService.test.ts: Símbolo "taskService" importado en src/services/taskService.test.ts no está exportado por src/services/taskService.ts. | src/types/Task.ts: Colisión de extensiones para el mismo módulo en la misma carpeta: src/types/Task.ts y src/types/task.ts. Consolida en un úni
+
+#### Evidencias adicionales
+
+Sin evidencias adicionales registradas.
+
+#### Resultado
+
+- Estado final real: Fallido (failed)
+- Recuperación ejecutada/lograda: No
+- Resumen de resultado: No se ejecutó recuperación adicional.
+- Acción sugerida: Revisar el error técnico original y validar la configuración del módulo.
+
+## Resumen
+
+- Problemas recurrentes: ERR_STREAM_TIMEOUT (3x) | ERR_VAULT_LOCKED (2x) | ERR_PROVIDER_OFFLINE (2x)
+- Errores pendientes: 11
+- Cancelados: 0
+- Advertencias: 2
+- Errores solucionados: 0
+- Recuperaciones: 0
+- Con diagnóstico estructural: 11
+- Sin diagnóstico estructural: 0
+- Observaciones: Exportación generada con diagnóstico estructural completo, sin secretos ni truncamiento silencioso (11 registros).
